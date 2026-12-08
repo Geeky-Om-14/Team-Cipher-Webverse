@@ -1,0 +1,6 @@
+{
+  "name": "DoodleKit SaaS Template",
+  "description": "A playful, modern Hand-Drawn Doodle and Neo-Brutalist SaaS landing page template built with pure HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

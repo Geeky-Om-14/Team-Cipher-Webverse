@@ -1,0 +1,1503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>[PROJECT NAME] — Built by Team Cipher</title>
+    <meta
+      name="description"
+      content="A playful, modern Hand-Drawn Doodle and Neo-Brutalist SaaS landing page template built by Team Cipher with pure HTML5, CSS3, and Vanilla JavaScript."
+    />
+    <meta property="og:title" content="[PROJECT NAME] — Built by Team Cipher" />
+    <meta
+      property="og:description"
+      content="Ship faster with a clean, customizable Neo-Brutalist SaaS landing page template built by Team Cipher."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans (800), Inter (400/500/600), Caveat (700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet (Pure CSS3 with :root Variables) -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Libraries via CDN (Graceful offline fallbacks included in script.js) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script
+      src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =================================================================== -->
+    <!-- BACKGROUND LAYER: FULL-PAGE COLORFUL HAND-DRAWN DOODLE ART          -->
+    <!-- Non-intrusive fixed/parallax SVG art layer (pointer-events: none)   -->
+    <!-- =================================================================== -->
+    <div class="doodle-bg-layer" aria-hidden="true">
+      <svg
+        class="doodle-bg-svg"
+        viewBox="0 0 1440 1000"
+        fill="none"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <!-- Dotted Grid Top-Left -->
+        <g class="doodle-bg-item" fill="#141414">
+          <circle cx="70" cy="110" r="3" />
+          <circle cx="98" cy="110" r="3" />
+          <circle cx="126" cy="110" r="3" />
+          <circle cx="70" cy="138" r="3" />
+          <circle cx="98" cy="138" r="3" />
+          <circle cx="126" cy="138" r="3" />
+          <circle cx="70" cy="166" r="3" />
+          <circle cx="98" cy="166" r="3" />
+          <circle cx="126" cy="166" r="3" />
+        </g>
+
+        <!-- Coral Geometric Squiggle (Top Center-Left) -->
+        <path
+          class="doodle-bg-item doodle-parallax-slow"
+          d="M280 95C305 68 335 120 365 92C395 64 425 116 455 88"
+          stroke="var(--doodle-coral)"
+          stroke-width="6"
+          stroke-linecap="round"
+        />
+
+        <!-- Yellow Multi-Point Star (Top Right) -->
+        <path
+          class="doodle-bg-item doodle-parallax-fast"
+          d="M1260 95L1272 125L1304 128L1278 148L1286 180L1260 162L1234 180L1242 148L1216 128L1248 125L1260 95Z"
+          fill="var(--doodle-yellow)"
+          stroke="#141414"
+          stroke-width="3"
+          stroke-linejoin="round"
+        />
+
+        <!-- Purple Spiral Loop (Mid-Left) -->
+        <path
+          class="doodle-bg-item doodle-parallax-slow"
+          d="M95 430C125 410 155 440 138 470C121 500 80 485 88 450C96 415 155 390 185 430C215 470 175 530 130 520"
+          stroke="var(--doodle-purple)"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+
+        <!-- Blue Paper Airplane (Right Side) -->
+        <g class="doodle-bg-item doodle-parallax-fast" transform="translate(1285 370) rotate(-14)">
+          <path
+            d="M4 26L76 4L50 64L34 40L4 26Z"
+            fill="var(--doodle-blue)"
+            stroke="#141414"
+            stroke-width="3"
+            stroke-linejoin="round"
+          />
+          <path d="M76 4L34 40" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+          <path
+            d="M-28 48C-18 42 -8 40 2 34"
+            stroke="#141414"
+            stroke-width="2.5"
+            stroke-dasharray="5 6"
+            stroke-linecap="round"
+          />
+        </g>
+
+        <!-- Mint Smiley / Sparkle Doodle (Center-Bottom Left) -->
+        <g class="doodle-bg-item doodle-parallax-slow" transform="translate(210 730) rotate(8)">
+          <circle cx="36" cy="36" r="30" fill="var(--accent-primary)" stroke="#141414" stroke-width="3" />
+          <circle cx="25" cy="29" r="3.5" fill="#141414" />
+          <circle cx="47" cy="29" r="3.5" fill="#141414" />
+          <path d="M23 44C28 52 44 52 49 44" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+        </g>
+
+        <!-- Pink Hand-Drawn Pentagon (Top Mid-Right) -->
+        <polygon
+          class="doodle-bg-item doodle-parallax-fast"
+          points="920,140 950,162 938,197 902,197 890,162"
+          fill="var(--doodle-pink)"
+          stroke="#141414"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+
+        <!-- Yellow Lightning Bolt (Mid-Right Lower) -->
+        <path
+          class="doodle-bg-item doodle-parallax-fast"
+          d="M1340 650L1308 704H1336L1318 756L1372 692H1340L1358 650H1340Z"
+          fill="var(--doodle-yellow)"
+          stroke="#141414"
+          stroke-width="3"
+          stroke-linejoin="round"
+        />
+
+        <!-- Curved Dashed Connector Path Weaving Bottom -->
+        <path
+          class="doodle-bg-item"
+          d="M60 880C260 810 420 960 660 870C890 785 1120 940 1370 855"
+          stroke="var(--doodle-purple)"
+          stroke-width="3.5"
+          stroke-dasharray="10 10"
+          stroke-linecap="round"
+        />
+        <circle cx="60" cy="880" r="8" fill="var(--doodle-pink)" stroke="#141414" stroke-width="2.5" />
+        <circle cx="1370" cy="855" r="8" fill="var(--doodle-blue)" stroke="#141414" stroke-width="2.5" />
+
+        <!-- Coral & Blue Floating Geometric Triangles -->
+        <polygon
+          class="doodle-bg-item doodle-parallax-slow"
+          points="720,80 748,128 692,128"
+          fill="var(--doodle-blue)"
+          stroke="#141414"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <rect
+          class="doodle-bg-item doodle-parallax-fast"
+          x="1080"
+          y="780"
+          width="34"
+          height="34"
+          rx="6"
+          transform="rotate(18 1080 780)"
+          fill="var(--doodle-coral)"
+          stroke="#141414"
+          stroke-width="2.5"
+        />
+      </svg>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION: NAVBAR                                                     -->
+    <!-- Brand: [PROJECT NAME] + "Built by Team Cipher" badge                -->
+    <!-- =================================================================== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <!-- Zone 1: Brand Wordmark + Team Cipher Identity Badge -->
+        <a href="#top" class="brand-link" aria-label="[PROJECT NAME] — Built by Team Cipher">
+          <svg
+            class="brand-doodle-icon"
+            width="36"
+            height="36"
+            viewBox="0 0 36 36"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect
+              x="3"
+              y="4"
+              width="28"
+              height="28"
+              rx="8"
+              fill="var(--accent-primary)"
+              stroke="#141414"
+              stroke-width="2.5"
+            />
+            <path
+              d="M11 14.5C13.5 11.5 17 11.5 18.5 15C20 18.5 23.5 18 25.5 14"
+              stroke="#141414"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M11 23H24"
+              stroke="#141414"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="brand-name">[PROJECT NAME]</span>
+          <span class="brand-team-badge">Built by Team Cipher</span>
+        </a>
+
+        <!-- Zone 2: 4 Clean Single-Line Navigation Links (No Pricing) -->
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#capabilities" class="nav-link">Capabilities</a>
+          <a href="#sandbox" class="nav-link">Live Demo</a>
+          <a href="#team-cipher" class="nav-link">Team Cipher</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="header-actions">
+          <a href="#early-access" class="btn btn-primary btn-sm nav-cta">
+            Start Free
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Drawer -->
+      <div class="mobile-drawer" id="mobileDrawer" hidden>
+        <div class="container mobile-drawer-inner">
+          <a href="#features" class="mobile-nav-link">Features</a>
+          <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+          <a href="#sandbox" class="mobile-nav-link">Live Demo</a>
+          <a href="#team-cipher" class="mobile-nav-link">Team Cipher</a>
+          <a href="#early-access" class="btn btn-primary mobile-drawer-cta">
+            Start Free
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ================================================================= -->
+      <!-- SECTION: HERO                                                     -->
+      <!-- Projector-scale typography, mint SVG circle, coral squiggle       -->
+      <!-- ================================================================= -->
+      <section class="hero-section" id="hero">
+        <div class="container hero-grid">
+          <!-- Left Column: Copy, CTAs, Caveat Doodle Callout -->
+          <div class="hero-copy gs-hero-reveal">
+            <div class="hero-brand-row">
+              <span class="hero-team-pill">Built by Team Cipher</span>
+              <span class="hero-tagline-text">[TAGLINE]</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="circled-word">
+                Ship
+                <!-- Hand-Drawn Mint #6AC192 Circle Around Key Word -->
+                <svg
+                  class="hero-circle-svg"
+                  viewBox="0 0 175 96"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 48C14 21 56 8 98 11C144 14 166 34 161 56C155 80 112 89 68 85C28 81 8 60 15 36C21 17 58 10 108 15"
+                    stroke="var(--accent-primary)"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M24 44C18 22 58 11 98 13C140 15 162 34 157 54"
+                    stroke="#141414"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              [PROJECT NAME]
+              <span class="highlight-word">
+                faster.
+                <!-- Hand-Drawn Coral #FF6B6B Squiggle Underline -->
+                <svg
+                  class="hero-squiggle"
+                  viewBox="0 0 220 26"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 17C38 6 72 21 108 12C144 4 178 19 216 9"
+                    stroke="var(--doodle-coral)"
+                    stroke-width="7"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 21C44 10 78 22 114 14C148 7 182 20 212 13"
+                    stroke="#141414"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Replace scattered spreadsheets, endless status meetings, and
+              bloated trackers with one crisp workspace your entire team
+              actually enjoys opening every morning.
+            </p>
+
+            <div class="hero-cta-group">
+              <div class="cta-with-note">
+                <a href="#early-access" class="btn btn-primary btn-lg">
+                  <span>Start Free Trial</span>
+                  <i data-lucide="arrow-right" aria-hidden="true"></i>
+                </a>
+
+                <!-- Handwritten Caveat Note + Looped Hand-Drawn Arrow -->
+                <div class="doodle-callout" aria-hidden="true">
+                  <svg
+                    class="doodle-arrow-svg"
+                    width="64"
+                    height="50"
+                    viewBox="0 0 58 46"
+                    fill="none"
+                  >
+                    <path
+                      d="M52 38C36 42 20 35 16 23C13 14 22 9 27 14C32 19 24 27 15 24C8 22 6 14 8 6"
+                      stroke="#141414"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M3 11L8 5L14 10"
+                      stroke="#141414"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span class="caveat-note">No card needed!</span>
+                </div>
+              </div>
+
+              <a href="#sandbox" class="btn btn-secondary btn-lg">
+                <i data-lucide="play-circle" aria-hidden="true"></i>
+                <span>Try Live Sandbox</span>
+              </a>
+            </div>
+
+            <div class="hero-proof-line">
+              <span>100% Offline-Ready</span>
+              <span aria-hidden="true">·</span>
+              <span>2-minute setup</span>
+              <span aria-hidden="true">·</span>
+              <span>Export anytime</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Browser-Window Mockup Card -->
+          <div class="hero-visual gs-hero-visual">
+            <!-- Hand-Drawn Yellow #FFD166 Starburst Sticker -->
+            <div class="doodle-sticker sticker-yellow" aria-hidden="true">
+              <svg
+                class="starburst-svg"
+                width="92"
+                height="92"
+                viewBox="0 0 80 80"
+                fill="none"
+              >
+                <path
+                  d="M40 3L48 19L65 11L60 28L77 35L62 46L71 63L53 60L47 77L36 62L19 71L22 53L4 48L18 37L9 20L27 23L33 6L40 3Z"
+                  fill="var(--doodle-yellow)"
+                  stroke="#141414"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="sticker-text caveat-font">2x Speed</span>
+            </div>
+
+            <!-- Hand-Drawn Floating Purple Annotation Card -->
+            <div class="doodle-note-card" aria-hidden="true">
+              <span class="caveat-font">Click tabs &amp; add tasks!</span>
+            </div>
+
+            <!-- Hand-Drawn Pink Pentagon Sticker on Top-Left Corner -->
+            <div class="doodle-corner-sparkle" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
+                <polygon
+                  points="24,4 44,18 36,42 12,42 4,18"
+                  fill="var(--doodle-pink)"
+                  stroke="#141414"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <!-- Browser Window Frame -->
+            <div class="browser-frame hero-browser">
+              <div class="browser-topbar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="browser-address">
+                  <i data-lucide="lock" aria-hidden="true"></i>
+                  <span>app.projectname.io/sprint-q4</span>
+                </div>
+              </div>
+
+              <div class="browser-body">
+                <!-- Mockup Header + Interactive View Tabs -->
+                <div class="mockup-header">
+                  <div>
+                    <h2 class="mockup-title">[PROJECT NAME] Workspace</h2>
+                    <p class="mockup-meta">
+                      <span>Launch Sprint</span>
+                      <span aria-hidden="true">·</span>
+                      <span id="heroTaskCount" class="tabular-nums">4 active items</span>
+                    </p>
+                  </div>
+
+                  <div
+                    class="segmented-control"
+                    role="tablist"
+                    aria-label="Workspace view"
+                  >
+                    <button
+                      type="button"
+                      class="seg-btn is-active"
+                      role="tab"
+                      aria-selected="true"
+                      data-hero-view="board"
+                    >
+                      Board
+                    </button>
+                    <button
+                      type="button"
+                      class="seg-btn"
+                      role="tab"
+                      aria-selected="false"
+                      data-hero-view="metrics"
+                    >
+                      Metrics
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Hero View 1: Interactive Task List -->
+                <div class="hero-view-panel" id="heroViewBoard">
+                  <form class="hero-quick-add" id="heroQuickAddForm">
+                    <input
+                      type="text"
+                      id="heroQuickInput"
+                      class="brutal-input"
+                      placeholder="Add a sprint task..."
+                      aria-label="Add a sprint task"
+                      maxlength="64"
+                    />
+                    <button type="submit" class="btn btn-primary btn-sm">
+                      Add
+                    </button>
+                  </form>
+
+                  <ul class="hero-task-list" id="heroTaskList">
+                    <li class="hero-task-item is-done">
+                      <button
+                        type="button"
+                        class="task-check"
+                        aria-label="Toggle task completion"
+                      >
+                        <i data-lucide="check" aria-hidden="true"></i>
+                      </button>
+                      <span class="task-label">Finalize onboarding checklist</span>
+                      <span class="task-owner">Om · Done</span>
+                    </li>
+                    <li class="hero-task-item">
+                      <button
+                        type="button"
+                        class="task-check"
+                        aria-label="Toggle task completion"
+                      ></button>
+                      <span class="task-label">Ship interactive workflow demo</span>
+                      <span class="task-owner">Ninad · Today</span>
+                    </li>
+                    <li class="hero-task-item">
+                      <button
+                        type="button"
+                        class="task-check"
+                        aria-label="Toggle task completion"
+                      ></button>
+                      <span class="task-label">Connect webhook export endpoint</span>
+                      <span class="task-owner">Parth · Tomorrow</span>
+                    </li>
+                    <li class="hero-task-item">
+                      <button
+                        type="button"
+                        class="task-check"
+                        aria-label="Toggle task completion"
+                      ></button>
+                      <span class="task-label">Publish customer release notes</span>
+                      <span class="task-owner">Palak · Friday</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Hero View 2: Quick Metrics Panel -->
+                <div class="hero-view-panel" id="heroViewMetrics" hidden>
+                  <div class="mini-kpi-grid">
+                    <div class="mini-kpi-box">
+                      <span class="mini-kpi-label">Cycle Time</span>
+                      <strong class="mini-kpi-val tabular-nums">1.8 days</strong>
+                    </div>
+                    <div class="mini-kpi-box accent-yellow">
+                      <span class="mini-kpi-label">Shipped Weekly</span>
+                      <strong class="mini-kpi-val tabular-nums">28 tasks</strong>
+                    </div>
+                    <div class="mini-kpi-box accent-purple">
+                      <span class="mini-kpi-label">Team Focus</span>
+                      <strong class="mini-kpi-val tabular-nums">94%</strong>
+                    </div>
+                  </div>
+                  <div class="mini-bar-chart" aria-label="Weekly completion trend">
+                    <div class="mini-bar-col">
+                      <div class="mini-bar" style="--bar-h: 48%"></div>
+                      <span>Mon</span>
+                    </div>
+                    <div class="mini-bar-col">
+                      <div class="mini-bar" style="--bar-h: 72%"></div>
+                      <span>Tue</span>
+                    </div>
+                    <div class="mini-bar-col">
+                      <div class="mini-bar" style="--bar-h: 64%"></div>
+                      <span>Wed</span>
+                    </div>
+                    <div class="mini-bar-col">
+                      <div class="mini-bar is-peak" style="--bar-h: 92%"></div>
+                      <span>Thu</span>
+                    </div>
+                    <div class="mini-bar-col">
+                      <div class="mini-bar" style="--bar-h: 80%"></div>
+                      <span>Fri</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION: FEATURES (Alternating 2-Column Zig-Zag + SVG Connectors) -->
+      <!-- Swap [FEATURE 1], [FEATURE 2], [FEATURE 3]                        -->
+      <!-- ================================================================= -->
+      <section class="features-section" id="features">
+        <div class="container">
+          <div class="section-header gs-fade-up">
+            <p class="section-kicker">How it works</p>
+            <h2 class="section-title">
+              Three focused workflows that replace five bloated tools
+            </h2>
+            <p class="section-subtitle">
+              Every module in [PROJECT NAME] is interactive right here. Search,
+              advance stages, and inspect analytics below.
+            </p>
+          </div>
+
+          <div class="zigzag-wrapper">
+            <!-- ROW 1: [FEATURE 1] Live Search & Filter Demo -->
+            <div class="feature-row gs-feature-row">
+              <div class="feature-copy">
+                <span class="feature-index tabular-nums">01. [FEATURE 1]</span>
+                <h3 class="feature-heading">
+                  Find any decision, spec, or task in 40 milliseconds
+                </h3>
+                <p class="feature-desc">
+                  Stop digging through nested folders or stale chat threads.
+                  Filter your entire workspace by team, status, or keyword in
+                  one keystroke.
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--accent-primary)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Instant keyboard search across docs and tasks</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-blue)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Zero-lag category filters with saved team views</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Clean links you can share directly in standups</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Interactive Search & Filter Demo Box -->
+              <div class="feature-card-wrap">
+                <div class="card-doodle-badge corner-blue" aria-hidden="true">
+                  <span class="caveat-font">Try typing!</span>
+                </div>
+                <div class="brutal-card demo-search-card">
+                  <div class="demo-card-top">
+                    <span class="demo-card-title">Live Workspace Search</span>
+                    <span class="demo-card-count tabular-nums" id="searchResultCount">
+                      5 items
+                    </span>
+                  </div>
+
+                  <div class="search-input-wrap">
+                    <i data-lucide="search" aria-hidden="true"></i>
+                    <input
+                      type="search"
+                      id="featureSearchInput"
+                      class="brutal-input search-field"
+                      placeholder="Try typing 'billing', 'onboarding', or 'API'..."
+                      aria-label="Filter workspace items"
+                    />
+                  </div>
+
+                  <div class="filter-tabs" role="group" aria-label="Category filter">
+                    <button type="button" class="filter-tab is-active" data-filter="all">
+                      All
+                    </button>
+                    <button type="button" class="filter-tab" data-filter="design">
+                      Design
+                    </button>
+                    <button type="button" class="filter-tab" data-filter="engineering">
+                      Engineering
+                    </button>
+                    <button type="button" class="filter-tab" data-filter="launch">
+                      Launch
+                    </button>
+                  </div>
+
+                  <ul class="search-results-list" id="searchResultsList">
+                    <!-- Populated & filtered by script.js -->
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dashed Curved SVG Connector 1 -> 2 -->
+            <div class="connector-svg-wrap" aria-hidden="true">
+              <svg
+                class="connector-svg"
+                viewBox="0 0 800 96"
+                fill="none"
+                preserveAspectRatio="none"
+              >
+                <circle cx="580" cy="10" r="7" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="2.5" />
+                <path
+                  class="connector-path"
+                  d="M580 17 C580 62, 220 34, 220 79"
+                  stroke="#141414"
+                  stroke-width="3"
+                  stroke-dasharray="9 9"
+                  stroke-linecap="round"
+                />
+                <circle cx="220" cy="86" r="7" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2.5" />
+              </svg>
+            </div>
+
+            <!-- ROW 2: [FEATURE 2] Team & Workflow Approval Card -->
+            <div class="feature-row is-reversed gs-feature-row">
+              <div class="feature-copy">
+                <span class="feature-index tabular-nums">02. [FEATURE 2]</span>
+                <h3 class="feature-heading">
+                  Keep handoffs moving without chasing people on Slack
+                </h3>
+                <p class="feature-desc">
+                  Turn multi-step reviews into clear, clickable sign-offs.
+                  Everyone knows what is in draft, what needs review, and what
+                  is ready to ship.
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>One-click stage transitions with full history</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Automatic readiness progress across team owners</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-pink)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Built-in checklists before any release goes live</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Interactive Team & Workflow Card -->
+              <div class="feature-card-wrap">
+                <div class="card-doodle-badge corner-pink" aria-hidden="true">
+                  <span class="caveat-font">Check items off!</span>
+                </div>
+                <div class="brutal-card demo-workflow-card">
+                  <div class="demo-card-top">
+                    <span class="demo-card-title">Release Approval · Q4 Landing</span>
+                    <span class="workflow-stage-label" id="workflowStageLabel">
+                      Stage: In Review
+                    </span>
+                  </div>
+
+                  <!-- Clickable Stage Buttons -->
+                  <div class="stage-stepper" role="group" aria-label="Workflow stage">
+                    <button type="button" class="stage-step" data-stage="Draft">
+                      1. Draft
+                    </button>
+                    <button type="button" class="stage-step is-active" data-stage="In Review">
+                      2. In Review
+                    </button>
+                    <button type="button" class="stage-step" data-stage="Shipped">
+                      3. Shipped
+                    </button>
+                  </div>
+
+                  <!-- Clickable Checklist -->
+                  <div class="workflow-checklist" id="workflowChecklist">
+                    <label class="workflow-check-item">
+                      <input type="checkbox" checked />
+                      <span class="custom-checkbox"></span>
+                      <span class="workflow-item-text">Copy &amp; headline sign-off</span>
+                      <span class="workflow-item-owner">Design</span>
+                    </label>
+                    <label class="workflow-check-item">
+                      <input type="checkbox" checked />
+                      <span class="custom-checkbox"></span>
+                      <span class="workflow-item-text">Lighthouse accessibility audit</span>
+                      <span class="workflow-item-owner">Frontend</span>
+                    </label>
+                    <label class="workflow-check-item">
+                      <input type="checkbox" />
+                      <span class="custom-checkbox"></span>
+                      <span class="workflow-item-text">Production DNS &amp; analytics check</span>
+                      <span class="workflow-item-owner">Infra</span>
+                    </label>
+                  </div>
+
+                  <div class="workflow-footer">
+                    <div class="progress-track" aria-hidden="true">
+                      <div
+                        class="progress-fill"
+                        id="workflowProgressFill"
+                        style="width: 67%"
+                      ></div>
+                    </div>
+                    <span class="workflow-percent tabular-nums" id="workflowPercent">
+                      67% ready
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dashed Curved SVG Connector 2 -> 3 -->
+            <div class="connector-svg-wrap" aria-hidden="true">
+              <svg
+                class="connector-svg"
+                viewBox="0 0 800 96"
+                fill="none"
+                preserveAspectRatio="none"
+              >
+                <circle cx="220" cy="10" r="7" fill="var(--doodle-purple)" stroke="#141414" stroke-width="2.5" />
+                <path
+                  class="connector-path"
+                  d="M220 17 C220 62, 580 34, 580 79"
+                  stroke="#141414"
+                  stroke-width="3"
+                  stroke-dasharray="9 9"
+                  stroke-linecap="round"
+                />
+                <circle cx="580" cy="86" r="7" fill="var(--accent-primary)" stroke="#141414" stroke-width="2.5" />
+              </svg>
+            </div>
+
+            <!-- ROW 3: [FEATURE 3] Interactive Progress & Analytics Bar Card -->
+            <div class="feature-row gs-feature-row">
+              <div class="feature-copy">
+                <span class="feature-index tabular-nums">03. [FEATURE 3]</span>
+                <h3 class="feature-heading">
+                  Spot bottlenecks early with honest, human-readable metrics
+                </h3>
+                <p class="feature-desc">
+                  No complex BI queries required. Switch between weekly,
+                  monthly, or quarterly views to see delivery velocity and team
+                  capacity at a glance.
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-purple)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Real-time throughput across every sprint cycle</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--accent-primary)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Tabular figures designed for crisp weekly reports</span>
+                  </li>
+                  <li>
+                    <svg class="check-doodle" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" fill="var(--doodle-blue)" stroke="#141414" stroke-width="2" />
+                      <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>One-click CSV or JSON summary for stakeholders</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Interactive Analytics Card -->
+              <div class="feature-card-wrap">
+                <div class="card-doodle-badge corner-yellow" aria-hidden="true">
+                  <span class="caveat-font">Switch ranges!</span>
+                </div>
+                <div class="brutal-card demo-analytics-card">
+                  <div class="demo-card-top">
+                    <span class="demo-card-title">Delivery Velocity</span>
+                    <div class="segmented-control" role="group" aria-label="Timeframe">
+                      <button type="button" class="seg-btn is-active" data-range="7d">
+                        7 Days
+                      </button>
+                      <button type="button" class="seg-btn" data-range="30d">
+                        30 Days
+                      </button>
+                      <button type="button" class="seg-btn" data-range="90d">
+                        Quarter
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="analytics-summary-row">
+                    <div>
+                      <span class="analytics-label">Completed</span>
+                      <strong class="analytics-value tabular-nums" id="analyticsTotal">
+                        42 tasks
+                      </strong>
+                    </div>
+                    <div>
+                      <span class="analytics-label">Avg. Cycle</span>
+                      <strong class="analytics-value tabular-nums" id="analyticsCycle">
+                        1.6 days
+                      </strong>
+                    </div>
+                    <div>
+                      <span class="analytics-label">On-Time</span>
+                      <strong class="analytics-value tabular-nums" id="analyticsRate">
+                        96%
+                      </strong>
+                    </div>
+                  </div>
+
+                  <div class="analytics-bars" id="analyticsBars">
+                    <!-- Dynamic bars updated by script.js -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION: BENTO GRID (4-Card Asymmetric Capabilities Showcase)       -->
+      <!-- Uses #FFFFFF, #FFD166, #9B5DE5, and #6AC192 backgrounds           -->
+      <!-- ================================================================= -->
+      <section class="bento-section" id="capabilities">
+        <div class="container">
+          <div class="section-header gs-fade-up">
+            <p class="section-kicker">Why choose [PROJECT NAME]</p>
+            <h2 class="section-title">
+              Built with craft, speed, and zero clutter
+            </h2>
+            <p class="section-subtitle">
+              Every capability is designed to save hours each week without
+              forcing your team through a month-long onboarding.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <!-- Card 1 (White, Span 7): Keyboard-First Speed -->
+            <article class="bento-card bento-span-7 bg-white gs-bento-card">
+              <div class="bento-card-content">
+                <span class="bento-kicker">01 · Keyboard-First Design</span>
+                <h3 class="bento-title">
+                  Navigate your entire workspace without touching the mouse
+                </h3>
+                <p class="bento-text">
+                  Trigger commands, assign owners, and jump between boards with
+                  memorable two-key shortcuts. Click any keycap below to preview
+                  its action.
+                </p>
+
+                <div class="shortcut-bar">
+                  <button
+                    type="button"
+                    class="keycap-btn is-active"
+                    data-shortcut-msg="Command Palette: Jump to any project, doc, or member."
+                  >
+                    <kbd>Cmd</kbd> + <kbd>K</kbd>
+                  </button>
+                  <button
+                    type="button"
+                    class="keycap-btn"
+                    data-shortcut-msg="Quick Create: Open a new task draft from anywhere."
+                  >
+                    <kbd>C</kbd>
+                  </button>
+                  <button
+                    type="button"
+                    class="keycap-btn"
+                    data-shortcut-msg="Switch View: Toggle instantly between Board and List."
+                  >
+                    <kbd>G</kbd> then <kbd>B</kbd>
+                  </button>
+                </div>
+                <p class="shortcut-output" id="shortcutOutput">
+                  Command Palette: Jump to any project, doc, or member.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 (Yellow #FFD166, Span 5): Speed & Reliability -->
+            <article class="bento-card bento-span-5 bg-yellow gs-bento-card">
+              <div class="bento-card-content">
+                <span class="bento-kicker">02 · Local-First Sync</span>
+                <h3 class="bento-title">Sub-40ms UI response, even offline</h3>
+                <p class="bento-text">
+                  Changes save locally the instant you type and reconcile
+                  automatically when your connection returns.
+                </p>
+                <div class="bento-stat-box">
+                  <strong class="bento-big-num tabular-nums">38ms</strong>
+                  <span>median interaction latency across 10k items</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 (Purple #9B5DE5, Span 5): Collaborative Sharing -->
+            <article class="bento-card bento-span-5 bg-purple gs-bento-card">
+              <div class="bento-card-content">
+                <span class="bento-kicker">03 · Granular Sharing</span>
+                <h3 class="bento-title">Share clean client links in one click</h3>
+                <p class="bento-text">
+                  Give external stakeholders visibility without exposing internal
+                  drafts or private comments.
+                </p>
+
+                <div class="permission-panel">
+                  <div class="permission-row">
+                    <span>Public Link Access</span>
+                    <button
+                      type="button"
+                      class="toggle-switch"
+                      id="shareAccessToggle"
+                      role="switch"
+                      aria-checked="true"
+                      aria-label="Toggle public link access"
+                    >
+                      <span class="toggle-knob"></span>
+                    </button>
+                  </div>
+                  <p class="permission-status" id="shareAccessStatus">
+                    View-only link active · Copy URL ready
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4 (Mint Green #6AC192, Span 7): Open Data & Export -->
+            <article class="bento-card bento-span-7 bg-mint gs-bento-card">
+              <div class="bento-card-content">
+                <span class="bento-kicker">04 · Zero Lock-In</span>
+                <h3 class="bento-title">
+                  Export structured Markdown or JSON anytime
+                </h3>
+                <p class="bento-text">
+                  Your roadmap belongs to you. Pull clean data via webhook, CLI,
+                  or one-click archive without paying extra export fees.
+                </p>
+
+                <div class="code-preview-box">
+                  <pre class="code-snippet"><code>{ "workspace": "[PROJECT NAME]", "format": "markdown+json", "lockIn": false }</code></pre>
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm copy-btn"
+                    id="bentoCopyBtn"
+                  >
+                    <i data-lucide="copy" aria-hidden="true"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION: INTERACTIVE SANDBOX (Tabbed Live UI Playground)          -->
+      <!-- Lets visitors build tasks, test live :root theme colors, & export -->
+      <!-- ================================================================= -->
+      <section class="sandbox-section" id="sandbox">
+        <div class="container">
+          <div class="section-header gs-fade-up">
+            <p class="section-kicker">Interactive Live Sandbox</p>
+            <h2 class="section-title">
+              Test the workflow or re-theme this entire page live
+            </h2>
+            <p class="section-subtitle">
+              Switch tabs below to add custom tasks, swap the CSS
+              <code>:root</code> accent color across the whole site, or copy the
+              live JSON output.
+            </p>
+          </div>
+
+          <div class="sandbox-wrap gs-fade-up">
+            <!-- Colorful Doodle Sticker Overlapping Sandbox Corner -->
+            <div class="sandbox-doodle-sticker" aria-hidden="true">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path
+                  d="M32 4L38 22L56 16L44 32L58 46L39 44L34 60L25 44L7 48L18 32L6 17L24 22L32 4Z"
+                  fill="var(--doodle-blue)"
+                  stroke="#141414"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="caveat-font sandbox-sticker-label">Live!</span>
+            </div>
+
+            <div class="browser-frame sandbox-browser">
+              <div class="browser-topbar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+
+                <!-- Sandbox Tab Bar -->
+                <div class="sandbox-tabs" role="tablist" aria-label="Sandbox modes">
+                  <button
+                    type="button"
+                    class="sandbox-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-sandbox-tab="builder"
+                  >
+                    01. Workflow Builder
+                  </button>
+                  <button
+                    type="button"
+                    class="sandbox-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-sandbox-tab="theme"
+                  >
+                    02. Live Theme Studio
+                  </button>
+                  <button
+                    type="button"
+                    class="sandbox-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-sandbox-tab="export"
+                  >
+                    03. JSON Export
+                  </button>
+                </div>
+              </div>
+
+              <div class="sandbox-body">
+                <!-- TAB 1: Workflow Builder -->
+                <div class="sandbox-panel" id="sandboxPanelBuilder">
+                  <form class="sandbox-form" id="sandboxTaskForm">
+                    <input
+                      type="text"
+                      id="sandboxTaskTitle"
+                      class="brutal-input"
+                      placeholder="Add a custom workflow step (e.g. Run user interviews)..."
+                      aria-label="Workflow step title"
+                      maxlength="72"
+                      required
+                    />
+                    <select
+                      id="sandboxTaskPriority"
+                      class="brutal-select"
+                      aria-label="Priority"
+                    >
+                      <option value="High">High Priority</option>
+                      <option value="Medium" selected>Medium Priority</option>
+                      <option value="Low">Low Priority</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary">
+                      <i data-lucide="plus" aria-hidden="true"></i>
+                      <span>Add Step</span>
+                    </button>
+                  </form>
+
+                  <div class="sandbox-list-header">
+                    <span id="sandboxCountLabel" class="tabular-nums">
+                      3 steps in queue
+                    </span>
+                    <button
+                      type="button"
+                      class="text-action-btn"
+                      id="sandboxResetTasks"
+                    >
+                      Reset defaults
+                    </button>
+                  </div>
+
+                  <ul class="sandbox-task-list" id="sandboxTaskList">
+                    <!-- Populated by script.js -->
+                  </ul>
+                </div>
+
+                <!-- TAB 2: Live CSS Variable Theme Customizer -->
+                <div class="sandbox-panel" id="sandboxPanelTheme" hidden>
+                  <div class="theme-studio-grid">
+                    <div>
+                      <h3 class="sandbox-subhead">
+                        Live <code>:root</code> Accent Color
+                      </h3>
+                      <p class="sandbox-subcopy">
+                        Click any swatch to update <code>--accent-primary</code>
+                        across buttons, highlights, and charts in real time.
+                      </p>
+                      <div class="swatch-grid" role="group" aria-label="Accent color presets">
+                        <button
+                          type="button"
+                          class="swatch-btn is-active"
+                          data-accent="#6AC192"
+                          data-accent-name="Mint Green"
+                        >
+                          <span class="swatch-dot" style="background: #6AC192"></span>
+                          <span>Mint (#6AC192)</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="swatch-btn"
+                          data-accent="#FFD166"
+                          data-accent-name="Doodle Yellow"
+                        >
+                          <span class="swatch-dot" style="background: #FFD166"></span>
+                          <span>Yellow (#FFD166)</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="swatch-btn"
+                          data-accent="#FF6B6B"
+                          data-accent-name="Doodle Coral"
+                        >
+                          <span class="swatch-dot" style="background: #FF6B6B"></span>
+                          <span>Coral (#FF6B6B)</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="swatch-btn"
+                          data-accent="#9B5DE5"
+                          data-accent-name="Doodle Purple"
+                        >
+                          <span class="swatch-dot" style="background: #9B5DE5"></span>
+                          <span>Purple (#9B5DE5)</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="swatch-btn"
+                          data-accent="#4CC9F0"
+                          data-accent-name="Doodle Blue"
+                        >
+                          <span class="swatch-dot" style="background: #4CC9F0"></span>
+                          <span>Blue (#4CC9F0)</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="swatch-btn"
+                          data-accent="#F15BB5"
+                          data-accent-name="Doodle Pink"
+                        >
+                          <span class="swatch-dot" style="background: #F15BB5"></span>
+                          <span>Pink (#F15BB5)</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="theme-preview-card">
+                      <span class="caveat-font theme-preview-note">
+                        Live preview card!
+                      </span>
+                      <h4>Instant Re-Theming</h4>
+                      <p>
+                        All components read directly from CSS variables in
+                        <code>style.css</code> so your hackathon branding takes
+                        seconds.
+                      </p>
+                      <div class="theme-preview-actions">
+                        <button
+                          type="button"
+                          class="btn btn-primary btn-sm"
+                          id="themeResetBtn"
+                        >
+                          Reset to Mint Default
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- TAB 3: Live JSON Export -->
+                <div class="sandbox-panel" id="sandboxPanelExport" hidden>
+                  <div class="export-header">
+                    <div>
+                      <h3 class="sandbox-subhead">Live Workspace Payload</h3>
+                      <p class="sandbox-subcopy">
+                        Updates automatically as you modify tasks or theme colors.
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      class="btn btn-primary btn-sm"
+                      id="sandboxCopyJsonBtn"
+                    >
+                      <i data-lucide="copy" aria-hidden="true"></i>
+                      <span>Copy JSON</span>
+                    </button>
+                  </div>
+                  <pre class="export-code-block"><code id="sandboxJsonOutput"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION: MEET TEAM CIPHER (4 Creator Cards + Early Access CTA)    -->
+      <!-- Swap [Role / Track Lead] placeholders as needed                   -->
+      <!-- ================================================================= -->
+      <section class="team-section" id="team-cipher">
+        <div class="container">
+          <div class="section-header gs-fade-up">
+            <p class="section-kicker">The Builders Behind [PROJECT NAME]</p>
+            <h2 class="section-title">Meet Team Cipher</h2>
+            <p class="section-subtitle">
+              Four builders turning late-night whiteboard sketches into fast,
+              human-centered software.
+            </p>
+          </div>
+
+          <!-- 4 Neo-Brutalist Creator Cards -->
+          <div class="team-grid">
+            <!-- 1. Om Patil -->
+            <article class="brutal-card team-card card-mint gs-team-card">
+              <div class="team-avatar-frame bg-yellow">
+                <!-- Hand-Drawn SVG Avatar: Om Patil -->
+                <svg class="avatar-svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="60" r="48" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+                  <path d="M26 102C30 82 44 74 60 74C76 74 90 82 94 102" fill="var(--accent-primary)" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="60" cy="52" r="21" fill="#FDE2C4" stroke="#141414" stroke-width="3" />
+                  <path d="M38 47C40 31 52 24 66 26C78 28 84 37 82 47C74 40 50 40 38 47Z" fill="#141414" />
+                  <!-- Cool Round Glasses -->
+                  <circle cx="51" cy="53" r="6.5" fill="#FFFFFF" stroke="#141414" stroke-width="2.5" />
+                  <circle cx="69" cy="53" r="6.5" fill="#FFFFFF" stroke="#141414" stroke-width="2.5" />
+                  <line x1="57.5" y1="53" x2="62.5" y2="53" stroke="#141414" stroke-width="2.5" />
+                  <circle cx="51" cy="53" r="2" fill="#141414" />
+                  <circle cx="69" cy="53" r="2" fill="#141414" />
+                  <path d="M53 63C57 67 63 67 67 63" stroke="#141414" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Doodle Pentagon -->
+                  <polygon points="98,20 107,27 104,38 92,38 89,27" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+                <span class="caveat-font team-doodle-tag">Builder #01</span>
+              </div>
+              <div class="team-card-body">
+                <h3 class="team-name">Om Patil</h3>
+                <p class="team-role">[Role / Track Lead]</p>
+                <p class="team-bio">
+                  Architecting rapid prototypes, core system flows, and live
+                  product storytelling.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. Ninad Godse -->
+            <article class="brutal-card team-card card-blue gs-team-card">
+              <div class="team-avatar-frame bg-blue">
+                <!-- Hand-Drawn SVG Avatar: Ninad Godse -->
+                <svg class="avatar-svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="60" r="48" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+                  <path d="M26 102C30 82 44 74 60 74C76 74 90 82 94 102" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="60" cy="52" r="21" fill="#FAD4B0" stroke="#141414" stroke-width="3" />
+                  <path d="M39 45C42 28 58 22 72 28C81 32 84 41 81 49C72 42 52 38 39 45Z" fill="#141414" />
+                  <!-- Headphones Doodle -->
+                  <path d="M36 52C36 34 84 34 84 52" stroke="var(--doodle-coral)" stroke-width="4" stroke-linecap="round" />
+                  <rect x="31" y="47" width="8" height="14" rx="4" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2.2" />
+                  <rect x="81" y="47" width="8" height="14" rx="4" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2.2" />
+                  <circle cx="52" cy="53" r="2.5" fill="#141414" />
+                  <circle cx="68" cy="53" r="2.5" fill="#141414" />
+                  <path d="M53 63C57 67 64 67 68 62" stroke="#141414" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Lightning Badge -->
+                  <path d="M24 20L18 31H24L21 40L30 28H24L27 20H24Z" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="2" />
+                </svg>
+                <span class="caveat-font team-doodle-tag">Builder #02</span>
+              </div>
+              <div class="team-card-body">
+                <h3 class="team-name">Ninad Godse</h3>
+                <p class="team-role">[Role / Track Lead]</p>
+                <p class="team-bio">
+                  Engineering low-latency interactions, clean data pipelines,
+                  and resilient state logic.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. Parth Rokade -->
+            <article class="brutal-card team-card card-purple gs-team-card">
+              <div class="team-avatar-frame bg-purple">
+                <!-- Hand-Drawn SVG Avatar: Parth Rokade -->
+                <svg class="avatar-svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="60" r="48" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+                  <path d="M26 102C30 82 44 74 60 74C76 74 90 82 94 102" fill="var(--doodle-blue)" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="60" cy="52" r="21" fill="#F9D1AB" stroke="#141414" stroke-width="3" />
+                  <path d="M38 48C37 32 49 23 64 25C77 27 84 36 82 48C74 42 54 36 38 48Z" fill="#141414" />
+                  <circle cx="52" cy="53" r="2.5" fill="#141414" />
+                  <circle cx="68" cy="53" r="2.5" fill="#141414" />
+                  <path d="M52 62C56 67 64 67 68 62" stroke="#141414" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Cap Brim Accent -->
+                  <path d="M40 36C49 29 70 29 82 36L92 38C82 41 56 40 40 36Z" fill="var(--accent-primary)" stroke="#141414" stroke-width="2.2" />
+                  <!-- Floating Star -->
+                  <polygon points="96,20 99,27 106,28 100,33 102,40 96,36 90,40 92,33 86,28 93,27" fill="var(--doodle-yellow)" stroke="#141414" stroke-width="2" />
+                </svg>
+                <span class="caveat-font team-doodle-tag">Builder #03</span>
+              </div>
+              <div class="team-card-body">
+                <h3 class="team-name">Parth Rokade</h3>
+                <p class="team-role">[Role / Track Lead]</p>
+                <p class="team-bio">
+                  Crafting expressive UI systems, playful motion choreography,
+                  and seamless demos.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. Palak Ingole -->
+            <article class="brutal-card team-card card-pink gs-team-card">
+              <div class="team-avatar-frame bg-pink">
+                <!-- Hand-Drawn SVG Avatar: Palak Ingole -->
+                <svg class="avatar-svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="60" r="48" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+                  <path d="M26 102C30 82 44 74 60 74C76 74 90 82 94 102" fill="var(--doodle-purple)" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+                  <!-- Long Hair Back -->
+                  <path d="M35 50C33 68 36 82 42 88H78C84 82 87 68 85 50C83 28 37 28 35 50Z" fill="#141414" />
+                  <circle cx="60" cy="52" r="20" fill="#FDE0C2" stroke="#141414" stroke-width="3" />
+                  <path d="M40 46C44 33 58 29 74 36C79 39 81 45 80 48C68 38 52 38 40 46Z" fill="#141414" />
+                  <circle cx="52" cy="53" r="2.5" fill="#141414" />
+                  <circle cx="68" cy="53" r="2.5" fill="#141414" />
+                  <circle cx="47" cy="58" r="3" fill="var(--doodle-pink)" opacity="0.65" />
+                  <circle cx="73" cy="58" r="3" fill="var(--doodle-pink)" opacity="0.65" />
+                  <path d="M53 62C57 67 63 67 67 62" stroke="#141414" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Heart / Sparkle Doodle -->
+                  <path d="M24 24C21 20 15 22 16 27C17 31 24 36 24 36C24 36 31 31 32 27C33 22 27 20 24 24Z" fill="var(--doodle-coral)" stroke="#141414" stroke-width="2" />
+                </svg>
+                <span class="caveat-font team-doodle-tag">Builder #04</span>
+              </div>
+              <div class="team-card-body">
+                <h3 class="team-name">Palak Ingole</h3>
+                <p class="team-role">[Role / Track Lead]</p>
+                <p class="team-bio">
+                  Designing intuitive user journeys, hand-drawn visual craft,
+                  and crisp product copy.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Early Access / Lead Capture Banner -->
+          <div class="brutal-card cta-banner gs-fade-up" id="early-access">
+            <div class="cta-banner-copy">
+              <h2 class="cta-banner-title">
+                Ready to ship [PROJECT NAME] with your team?
+              </h2>
+              <p class="cta-banner-text">
+                Enter your work email to launch a workspace in under two
+                minutes. Built with speed and zero bloat by Team Cipher.
+              </p>
+            </div>
+
+            <form class="cta-form" id="earlyAccessForm" novalidate>
+              <div class="cta-input-row">
+                <input
+                  type="email"
+                  id="earlyAccessEmail"
+                  class="brutal-input cta-email-input"
+                  placeholder="you@company.com"
+                  aria-label="Work email address"
+                  required
+                />
+                <button type="submit" class="btn btn-primary">
+                  Request Access
+                </button>
+              </div>
+              <p
+                class="form-feedback"
+                id="earlyAccessFeedback"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- SECTION: FOOTER + FULL-WIDTH TEAM CIPHER MINT BOTTOM BAR            -->
+    <!-- =================================================================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand-link">
+            <span class="brand-name">[PROJECT NAME]</span>
+            <span class="brand-team-badge">Built by Team Cipher</span>
+          </a>
+          <p class="footer-tagline">
+            [TAGLINE] · 100% offline-ready HTML5, CSS3 &amp; Vanilla JS template.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="#features">Features</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#sandbox">Live Demo</a>
+          <a href="#team-cipher">Team Cipher</a>
+        </nav>
+
+        <p class="footer-copy">
+          &copy; <span id="footerYear">2026</span> [PROJECT NAME].
+        </p>
+      </div>
+
+      <!-- Full-Width #6AC192 Team Cipher Credit Strip -->
+      <div class="footer-credit-bar">
+        <div class="container">
+          <p class="footer-credit-text">
+            Crafted with ⚡ by Team Cipher — Om Patil, Ninad Godse, Parth Rokade &amp; Palak Ingole
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
